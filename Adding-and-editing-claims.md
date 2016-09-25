@@ -19,5 +19,5 @@ Click on a claim you want to edit. On the popup, click `edit`:
 ![2016-09-25-183710_224x151_scrot](https://cloud.githubusercontent.com/assets/2612164/18816741/9e5e096c-834f-11e6-9755-a9545dd6ed3f.png)
 
 Now you can change the shape of that claim.
-When you are done, clock on the claim again, and click `edit` again.
+When you are done, click on the claim again, and click `edit` again.
 The coordinates of the claim will again be displayed in the Javascript console, see above.
