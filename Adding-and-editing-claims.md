@@ -1,3 +1,11 @@
+# Note
+Any changes you apply are in your browser only and will be reverted once you reload the page.
+
+If you want your claim to be published,
+edit [`claims.json`](https://github.com/dev3map/dev3map.github.io/blob/dev/data/claims.json)
+(click the pencil button at the top right)
+and [create a pull request](https://help.github.com/articles/about-pull-requests/).
+
 # Adding a new claim
 Click the `▱` button at the top left, below the zoom buttons.
 Your mouse cursor will turn into a plus sign or similar.
