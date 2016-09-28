@@ -1,7 +1,7 @@
 # Note
 Any changes you apply are in your browser only and will be reverted once you reload the page.
 
-If you want your claim to be published,
+If you want your claim to be published, either [send /u/Gjum the coordinates](https://www.reddit.com/message/compose/?to=Gjum) or
 edit [`claims.json`](https://github.com/dev3map/dev3map.github.io/blob/dev/data/claims.json)
 (click the pencil button at the top right)
 and [create a pull request](https://help.github.com/articles/about-pull-requests/).
