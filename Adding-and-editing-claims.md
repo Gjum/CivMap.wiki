@@ -27,3 +27,4 @@ claim json: {"name":"Aquila","color":"#0099ff","positions":[ ... ]}
 ### Notes
 - do not reload the page while editing, all changes will be lost
 - load a claim by pasting its JSON into the `Claim JSON` field, you can use this for "backing up" and restoring your claim while you edit, or to set coordinates to a "nice" value
+- the coordinates in the JSON are ordered `[z, x]`, because `lat, long` is an international standard for map coordinates
