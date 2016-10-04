@@ -1,1 +1,2 @@
-Welcome to the dev3map.github.io wiki!
+- [Adding and editing claims](https://github.com/dev3map/dev3map.github.io/wiki/Adding-and-editing-claims)
+- [Contributing VoxelMap data](https://github.com/dev3map/dev3map.github.io/wiki/Contributing#how-to-contribute-voxelmap-data)
