@@ -7,7 +7,7 @@
 4. set the claim name and a nice color, it should be different from other nearby claims
 5. when you are done, copy the `Claim JSON`
   <img align="right" src="https://cloud.githubusercontent.com/assets/2612164/19094558/e7762e7a-8a90-11e6-9657-187ef58e43fe.png" />
-  and post it as a comment to your claim announcement on /r/Devoted and include the text "claim json", example:
+  and post it as a comment to your claim announcement on /r/Devoted and **include the text "claim json"**, example:
 
 ```
 claim json: {"name":"Aquila","color":"#0099ff","positions":[ ... ]}
