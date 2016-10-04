@@ -1,3 +1,5 @@
+[How to contribute claims](https://github.com/dev3map/dev3map.github.io/wiki/Adding-and-editing-claims)
+
 ### How to contribute VoxelMap data
 > Note that this will contain only the terrain data, and no waypoints
 
