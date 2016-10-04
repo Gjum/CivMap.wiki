@@ -1,31 +1,23 @@
-# Note
-Any changes you apply are in your browser only and will be reverted once you reload the page.
+### Add a new claim
+1. open the menu at the top right
+2. click `Add a claim`
+3. start clicking on the map to add corners
+4. set the claim name and a nice color, it should be different from other nearby claims
+5. when you are done, post the `Claim JSON` as a comment to your claim announcement on /r/Devoted and include the text "claim json", example:
 
-If you want your claim to be published, either [send /u/Gjum the coordinates](https://www.reddit.com/message/compose/?to=Gjum) or
-edit [`claims.json`](https://github.com/dev3map/dev3map.github.io/blob/dev/data/claims.json)
-(click the pencil button at the top right)
-and [create a pull request](https://help.github.com/articles/about-pull-requests/).
+```
+claim json: {"name":"Aquila","color":"#0099ff","positions":[ ... ]}
+```
 
-# Adding a new claim
-Click the `▱` button at the top left, below the zoom buttons.
-Your mouse cursor will turn into a plus sign or similar.
-Click on the map to add points to your claim.
-To finish drawing, click on the most recently placed corner again.
+### Edit a claim
+1. click on the claim to open its popup
+2. on the popup, click `edit` to open the editor
+3. edit the claim
+    - drag the corners
+    - click corners to delete them
+    - use the marker in the middle of a line to add a new corner on that line
+4. when you are done, post the `Claim JSON` in a new comment as outlined above; do not edit a previous comment because I won't see that it changed
 
-The coordinates of your claim will be displayed in the Javascript console.
-To open it, press `F12` (Chrome or Firefox) and select the `Console` tab.
-It will look like this:
-
-![2016-09-25-183420_454x175_scrot](https://cloud.githubusercontent.com/assets/2612164/18816740/9c38fe9e-834f-11e6-8bb2-11a27e825d6f.png)
-
-The relevant part is the `[[[-884,2094],[-658,2314],[-898,2640]]]`
-at the bottom, which are the corners of your claim.
-
-# Editing a claim
-Click on a claim you want to edit. On the popup, click `edit`:
-
-![2016-09-25-183710_224x151_scrot](https://cloud.githubusercontent.com/assets/2612164/18816741/9e5e096c-834f-11e6-9755-a9545dd6ed3f.png)
-
-Now you can change the shape of that claim.
-When you are done, click on the claim again, and click `edit` again.
-The coordinates of the claim will again be displayed in the Javascript console, see above.
+### Notes
+- do not reload the page while editing, all changes will be lost
+- load a claim by pasting its JSON into the `Claim JSON` field, you can use this for "backing up" and restoring your claim while you edit, or to set coordinates to a "nice" value
