@@ -25,7 +25,9 @@ claim json: {"name":"Aquila","color":"#0099ff","positions":[ ... ]}
     - use the marker in the middle of a line to add a new corner on that line
 4. when you are done, post the `Claim JSON` in a new comment as outlined above; do not edit a previous comment because I won't see that it changed
 
+<img align="right" src="https://cdn.discordapp.com/attachments/227826595757293570/233921223522779138/2016-10-07-135852_319x318_scrot.png" />
+
 ### Notes
-- do not reload the page while editing, all changes will be lost
+- when you reload the page, all changes will be lost, so make sure to copy the JSON
 - load a claim by pasting its JSON into the `Claim JSON` field, you can use this for "backing up" and restoring your claim while you edit, or to set coordinates to a "nice" value
 - the coordinates in the JSON are ordered `[z, x]`, because `lat, long` is an international standard for map coordinates
