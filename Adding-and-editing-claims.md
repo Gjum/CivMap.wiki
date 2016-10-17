@@ -22,10 +22,9 @@
     - drag the corners
     - click corners to delete them
     - use the marker in the middle of a line to add a new corner on that line
-    - click `Add another polygon` if you want to claim an area not connected to your previous claim
+    - <img align="right" src="https://cdn.discordapp.com/attachments/227826595757293570/233921223522779138/2016-10-07-135852_319x318_scrot.png" />
+      click `Add another polygon` if you want to claim an area not connected to your previous claim
 4. when you are done, post the `Claim JSON` in a **new post** as outlined above; do not edit a previous post!
-
-<img align="right" src="https://cdn.discordapp.com/attachments/227826595757293570/233921223522779138/2016-10-07-135852_319x318_scrot.png" />
 
 ### Notes
 - when you reload the page, all changes will be lost, so make sure to copy the JSON
