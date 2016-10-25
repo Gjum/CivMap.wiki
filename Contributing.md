@@ -1,7 +1,7 @@
 [How to contribute claims](https://github.com/dev3map/dev3map.github.io/wiki/Adding-and-editing-claims)
 
 ### How to contribute VoxelMap data
-> Note that this will contain only the terrain data, and no waypoints
+> Note that this will contain only the terrain data, and no waypoints.
 
 - Windows: go to %appdata%\.minecraft\mods\VoxelMods\voxelMap\cache
 - Mac: go to ~/Library/Application Support/minecraft/mods/VoxelMods/voxelMap/cache
@@ -21,6 +21,6 @@ VoxelMap stores per x/z coordinate up to four kinds of blocks, the height, and b
 Because VoxelMap stores the rendered blocks, and not just images, it is possible to combine multiple caches into one, even if there are conflicts between them.
 For example: a new contribution contains old data for a region, but the current main cache has more recent data, so we use the more recent data instead of overwriting it with the older data.
 
-**Why not JourneyMap?** JourneyMap only saves the generated PNGs, and only for day/night mode. While it is possible to combine the rendered images of VoxelMap and JourneyMap, it makes it very difficult to update the map later with more recent data.
+**Why not JourneyMap?** JourneyMap only saves the generated PNGs, and only for the preconfigured modes. While it is possible to combine the rendered images of VoxelMap and JourneyMap, it makes it very difficult to update the map later with more recent data.
 
 **Why not Xaero/MapWriter/...?** If you have considerable amounts of new map data in any format, I'll gladly take a look at it and try including it. However, many formats are not documented anywhere and thus are more difficult to use properly if at all.
