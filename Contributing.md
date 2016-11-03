@@ -6,7 +6,7 @@
 - Windows: go to %appdata%\.minecraft\mods\VoxelMods\voxelMap\cache
 - Mac: go to ~/Library/Application Support/minecraft/mods/VoxelMods/voxelMap/cache
 
-Then create a `.zip` archive with the `play.devoted.com` directory (or whatever address you use to connect to the server, also just sending the `play.devoted.com\world` directory is enough), upload it to a file hosting service of your choice (people seem to like [PixelDrain](http://pixeldra.in)), and send the link to [/u/Gjum on Reddit](https://www.reddit.com/message/compose/?to=Gjum).
+Then create a `.7z`, `.zip`, or `.rar` archive with the `play.devoted.com` directory (or whatever address you use to connect to the server, also just sending the `play.devoted.com\world` directory is enough), upload it to a file hosting service of your choice (people seem to like [PixelDrain](http://pixeldra.in)), and send the link to [/u/Gjum on Reddit](https://www.reddit.com/message/compose/?to=Gjum).
 
 ### Latest combined cache
 [Download 7Zip 2016-10-25](https://pixeldra.in/u/KNv8SL)
