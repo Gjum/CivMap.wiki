@@ -23,4 +23,6 @@ For example: a new contribution contains old data for a region, but the current 
 
 **Why not JourneyMap?** JourneyMap only saves the generated PNGs, and only for the preconfigured modes. While it is possible to combine the rendered images of VoxelMap and JourneyMap, it makes it very difficult to update the map later with more recent data.
 
-**Why not Xaero/MapWriter/...?** If you have considerable amounts of new map data in any format, I'll gladly take a look at it and try including it. However, many formats are not documented anywhere and thus are more difficult to use properly if at all.
+**Why not Mapwriter?** Mapwriter actually has an even better cache format than VoxelMap (if it's enabled in the settings), and I'll gladly take that data. At the moment, I cannot make use of it though, because I simply haven't written the code to combine contributed caches, but I will probably do that some time.
+
+**Why not Xaero/...?** If you have considerable amounts of new map data in any format, I'll gladly take a look at it and try including it. However, many formats are not documented anywhere and thus are more difficult to use properly if at all.
