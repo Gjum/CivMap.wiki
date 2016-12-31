@@ -1,3 +1,1 @@
-- [Adding and editing claims](https://github.com/dev3map/dev3map.github.io/wiki/Adding-and-editing-claims)
-- [Contributing VoxelMap data](https://github.com/dev3map/dev3map.github.io/wiki/Contributing#how-to-contribute-voxelmap-data)
-- [announcement on /r/Devoted](https://www.reddit.com/r/Devoted/comments/55wbg5/dev3mapgithubio_the_30_world_map/)
+- [Contributing VoxelMap data](https://github.com/Gjum/CivMap/wiki/Contributing#how-to-contribute-voxelmap-data)
