@@ -1,8 +1,8 @@
 ### How to contribute VoxelMap data
 > Note that this will contain only the terrain data, and no waypoints.
 
-- Windows: go to %appdata%\.minecraft\mods\VoxelMods\voxelMap\cache
-- Mac: go to ~/Library/Application Support/minecraft/mods/VoxelMods/voxelMap/cache
+- Windows: go to `%appdata%\.minecraft\mods\VoxelMods\voxelMap\cache`
+- Mac: go to `~/Library/Application Support/minecraft/mods/VoxelMods/voxelMap/cache`
 
 Then create a `.7z`, `.zip`, or `.rar` archive containing the directory of the server, and send it to whoever manages the map data.
 If it's a lot of data, you might need to upload it to a file hosting service of your choice (people seem to like [PixelDrain](http://pixeldra.in)).
