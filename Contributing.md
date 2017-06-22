@@ -1,6 +1,8 @@
 ### How to contribute VoxelMap data
 > Note that this will contain only the terrain data, and no waypoints.
 
+First of all, quit the server and wait a bit, so the map data files are written to your disk. Now open the map data cache directory:
+
 - Windows: go to `%appdata%\.minecraft\mods\VoxelMods\voxelMap\cache`
 - Mac: go to `~/Library/Application Support/minecraft/mods/VoxelMods/voxelMap/cache`
 
