@@ -20,8 +20,14 @@ VoxelMap [stores per x/z coordinate](https://gist.github.com/Gjum/02b9555f08ac7e
 Because VoxelMap stores the rendered blocks, and not just images, it is possible to combine multiple caches into one, even if there are conflicts between them.
 For example: a new contribution contains old data for a region, but the current main cache has more recent data, so we use the more recent data instead of overwriting it with the older data.
 
-**Why not JourneyMap?** JourneyMap only saves the generated PNGs, only for the preconfigured modes, and only with the currently selected resource pack. While it is possible to combine the rendered images of VoxelMap and JourneyMap, it often looks ugly with different resource packs, and it also makes it very difficult to update the map later with more recent data.
+#### Why not JourneyMap?
 
-**Why not Xaero/Mapwriter?** Xaero and Mapwriter actually have an even better cache format than VoxelMap, and I'll gladly take that data. At the moment, I cannot make use of it for the web map though, because I simply haven't written the code to combine contributed caches, but I will probably do that some time, and could also use the data for [other projects](https://github.com/Gjum/morechunks-forge).
+JourneyMap only saves the generated PNGs, only for the preconfigured modes, and only with the currently selected resource pack. While it is possible to combine the rendered images of VoxelMap and JourneyMap, it often looks ugly with different resource packs, and it also makes it very difficult to update the map later with more recent data. However if you have a lot mapped in JourneyMap, it might still be worth sending it in.
 
-**Why not ...?** If you have considerable amounts of new map data in any format, I'll gladly take a look at it and try including it. However, many formats are not documented anywhere and thus are more difficult to use properly if at all.
+#### Why not Xaero/Mapwriter?
+
+Xaero and Mapwriter actually have an even better cache format than VoxelMap, and I'll gladly take that data. At the moment, I cannot make use of it for the web map though, because I simply haven't written the code to combine contributed caches, but I will probably do that some time, and could also use the data for [other projects](https://github.com/Gjum/morechunks-forge).
+
+#### Why not ...?
+
+If you have considerable amounts of new map data in any format, I'll gladly take a look at it and try including it. However, many formats are not documented anywhere and thus are more difficult to use properly if at all.
