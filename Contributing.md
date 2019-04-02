@@ -9,6 +9,8 @@ First of all, quit the server and wait a bit, so the map data files are written 
 Then create a `.7z`, `.zip`, or `.rar` archive containing the directory of the server (e.g. `civclassic.com`), and send it to [/u/Gjum](https://www.reddit.com/message/compose?to=Gjum&subject=VoxelMap+Data&message=(Put%20link%20to%20VoxelMap%20data%20here)) or Discord: `@Gjum#5146`.
 If it's a lot of data, you might need to upload it to a file hosting service of your choice (for example [PixelDrain](https://pixeldra.in/) or [MediaFire](https://www.mediafire.com/)).
 
+Done! Thank you for contributing. You will always be [remembered](https://github.com/ccmap/ccmap.github.io/wiki/Contributors).
+
 It's possible that some of your map data might be overridden by someone else's (older) data, because of the way VoxelMap stores the map data. To ensure that the latest mapping of your city is used, you can clear your VoxelMap data (after backing it up somewhere else) and map just your city(/nation/...) and send that in addition to any other exploration data you have.
 
 The latest combined cache can be found on my [MediaFire](https://www.mediafire.com/folder/fyop6l75ojq3y/CCMap).
