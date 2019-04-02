@@ -6,11 +6,14 @@ First of all, quit the server and wait a bit, so the map data files are written 
 - Windows: go to `%appdata%\.minecraft\mods\VoxelMods\voxelMap\cache`
 - Mac: go to `~/Library/Application Support/minecraft/mods/VoxelMods/voxelMap/cache`
 
-Then create a `.7z`, `.zip`, or `.rar` archive containing the directory of the server, and send it to whoever manages the map data.
-If it's a lot of data, you might need to upload it to a file hosting service of your choice (people seem to like [PixelDrain](http://pixeldra.in)).
+Then create a `.7z`, `.zip`, or `.rar` archive containing the directory of the server (e.g. `civclassic.com`), and send it to [/u/Gjum](https://www.reddit.com/message/compose?to=Gjum&subject=VoxelMap+Data&message=(Put%20link%20to%20VoxelMap%20data%20here)) or Discord: `@Gjum#5146`.
+If it's a lot of data, you might need to upload it to a file hosting service of your choice (for example [PixelDrain](https://pixeldra.in/) or [MediaFire](https://www.mediafire.com/)).
+
+It's possible that some of your map data might be overridden by someone else's (older) data, because of the way VoxelMap stores the map data. To ensure that the latest mapping of your city is used, you can clear your VoxelMap data (after backing it up somewhere else) and map just your city(/nation/...) and send that in addition to any other exploration data you have.
+
+The latest combined cache can be found on my [MediaFire](https://www.mediafire.com/folder/fyop6l75ojq3y/CCMap).
 
 When you use someone else's cache, please make sure the modification times on the `x,z.zip` files are set correctly, or your next contribution will mess up the map (draw old terrain over new for example), and this can't be mitigated. If the times are all a bit in the past, and not all the same (especially not the time you unpacked them), you're good.
-
 
 ### Why VoxelMap?
 
