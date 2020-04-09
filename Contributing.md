@@ -1,6 +1,8 @@
 ### How to contribute VoxelMap data
 > Note that this will contain only the terrain data, and no waypoints.
 
+> If you just want to update a small part of the map, delete your map cache (see below) and then map it in one go, this makes it much easier for me to update the map with your data.
+
 First of all, quit the server and wait a bit, so the map data files are written to your disk. Now open the map data cache directory:
 
 - Windows: go to `%appdata%\.minecraft\mods\VoxelMods\voxelMap\cache`
